@@ -114,7 +114,6 @@ http://YOUR_EC2_PUBLIC_IP/
 👨‍💻 Author
 
 Aaquib Shaikh
-Final Year Engineering Project
 Hosted on AWS EC2 (Ubuntu + Apache)
 
 ⭐ Project Status
