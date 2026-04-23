@@ -112,7 +112,7 @@ http://YOUR_EC2_PUBLIC_IP/
 🔍 Search & filter system
 📱 Bootstrap responsive UI upgrade
 👨‍💻 Author
-
+developed by
 Aaquib Shaikh
 Hosted on AWS EC2 (Ubuntu + Apache)
 
